@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sankalp Hardiya — Software Developer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-text">SH</div>
+            <div class="loader-progress">
+                <div class="progress-line"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navigation" id="navigation">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">Sankalp Hardiya</span>
+            </div>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link active" data-section="home">Home</a>
+                <a href="#about" class="nav-link" data-section="about">About</a>
+                <a href="#work" class="nav-link" data-section="work">Work</a>
+                <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-greeting">
+                    <span class="greeting-text">Hello, I'm</span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-line">Sankalp Hardiya</span>
+                </h1>
+                <div class="hero-subtitle">
+                    <p class="subtitle-text">Software Developer focused on creating elegant digital experiences through clean code and thoughtful design.</p>
+                </div>
+                <div class="hero-location">
+                    <span class="location-dot"></span>
+                    <span class="location-text">Based in India</span>
+                </div>
+                <div class="hero-cta">
+                    <a href="#work" class="cta-primary">View Work</a>
+                    <a href="mailto:maya@example.com" class="cta-secondary">Get in Touch</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="visual-element">
+                    <div class="floating-card card-1">
+                        <div class="card-content">
+                            <div class="card-icon">→</div>
+                            <div class="card-text">Clean Code</div>
+                        </div>
+                    </div>
+                    <div class="floating-card card-2">
+                        <div class="card-content">
+                            <div class="card-icon">◊</div>
+                            <div class="card-text">Design Systems</div>
+                        </div>
+                    </div>
+                    <div class="floating-card card-3">
+                        <div class="card-content">
+                            <div class="card-icon">⚡</div>
+                            <div class="card-text">Performance</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+            <span class="scroll-text">Scroll</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-number">01</span>
+                <h2 class="section-title">About</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <div class="text-block">
+                        <p class="primary-text">
+                            A 4th-year Computer Science student and full‑stack web developer crafting fast, 
+                            responsive web applications with a strong focus on clean UI, UX,
+                             and maintainable code. Favors a minimalist approach, building simple,
+                              uncluttered interfaces and straightforward architectures that are easy to use, scale, and improve.
+                        </p>
+                    </div>
+                    <div class="text-block">
+                        <p class="secondary-text">
+                            My approach combines technical expertise with design sensibility, creating 
+                            solutions that are not only functional but also aesthetically pleasing and 
+                            maintainable.
+                        </p>
+                    </div>
+                    <div class="expertise-list">
+                        <div class="expertise-category">
+                            <h3 class="category-title">Frontend</h3>
+                            <ul class="skill-list">
+                                <li>React & Next.js</li>
+                                <li>TypeScript</li>
+                                <li>CSS & Design Systems</li>
+                                <li>Animation & Interactions</li>
+                            </ul>
+                        </div>
+                        <div class="expertise-category">
+                            <h3 class="category-title">Backend</h3>
+                            <ul class="skill-list">
+                                <li>Node.js & Express</li>
+                            
+                                <li>PostgreSQL & MongoDB</li>
+                                <li>REST & GraphQL APIs</li>
+                            </ul>
+                        </div>
+                        <div class="expertise-category">
+                            <h3 class="category-title">Tools</h3>
+                            <ul class="skill-list">
+                                <li>Git & GitHub</li>
+                                <li>VS code </li>
+                            
+                              
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="4">0</div>
+                            <div class="stat-label">Years Experience</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="50">4+</div>
+                            <div class="stat-label"> Projects Worked on</div>
+                        </div>
+                        <!-- <div class="stat-item">
+                            <div class="stat-number" data-count="15">0</div>
+                            <div class="stat-label">Happy Clients</div>
+                        </div> -->
+                    </div>
+                    <div class="about-image">
+                        <div class="image-placeholder">
+                            <img src="assets/photo_2025-02-20_19-47-03.jpg" class= "img-one" alt="My Photo" />
+                             <img src="assets/photo2.jpg" class="img-two" alt="">
+                            <div class="image-overlay"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Section -->
+    <section id="work" class="work">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-number">02</span>
+                <h2 class="section-title">Selected Work</h2>
+            </div>
+            <div class="work-content">
+              <div class="project-item" data-project="1">
+    <div class="project-visual">
+        <div class="project-image">
+            <!-- Replace src with your actual project screenshot -->
+            <img 
+                src="assets/virtual.png" 
+                alt="Virtual Herbal Garden Website Screenshot"
+                class="project-img"
+            />
+            <div class="project-overlay">
+                <div class="overlay-content">
+                    <div class="project-icon">🌿</div>
+                    <div class="project-preview">Virtual Herbal Garden</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="project-info">
+        <div class="project-meta">
+            <span class="project-year">2025</span>
+            <span class="project-type">Web Application</span>
+        </div>
+
+        <h3 class="project-title">Virtual Herbal Garden</h3>
+
+        <p class="project-description">
+            A web application developed as my first minor project, designed to showcase medicinal plants with structured information, categories
+            , and a simple search feature.
+The project also includes basic 3D plant
+ models to enhance visual understanding and 
+ user engagement. Through this project, I gained
+  hands-on experience with React fundamentals, component-based architecture, data handling, and integrating 3D elements into a web interface.
+        </p>
+
+        <div class="project-tech">
+            <span class="tech-tag">React</span>
+            <span class="tech-tag">Vite</span>
+            <span class="tech-tag">CSS</span>
+            <span class="tech-tag">JavaScript</span>
+            <span class="tech-tag">JSON / MongoDB</span>
+        </div>
+
+        <div class="project-links">
+    <a 
+        href="https://herbalgarden0.netlify.app/" 
+        target="_blank" 
+        class="project-link"
+    >
+        View Live
+    </a>
+
+    <a 
+        href="https://github.com/SankalpHardiya/Minor-Project" 
+        target="_blank" 
+        class="project-link"
+    >
+        Source Code
+    </a>
+</div>
+
+    </div>
+</div>
+
+
+        <div class="project-item" data-project="2">
+    <div class="project-visual">
+        <div class="project-image">
+              <img 
+                src="assets/finshight.png" 
+                alt="Finsight AI Dashboard "
+                class="project-img"
+            />
+            <div class="image-placeholder">
+                <div class="project-overlay">
+                    <div class="overlay-content">
+                        <div class="project-icon">📊</div>
+                        <div class="project-preview">Finsight AI</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="project-info">
+        <div class="project-meta">
+            <span class="project-year">2025</span>
+            <span class="project-type">Major Project</span>
+        </div>
+
+        <h3 class="project-title">Finsight AI</h3>
+
+        <p class="project-description">
+       FinSight AI is an AI-powered personal finance web application designed to help users track and manage expenses across multiple accounts through real-time budget alerts and interactive dashboards.
+
+The platform automates receipt processing using Gemini-based OCR, intelligently extracting and categorizing transactions to significantly reduce manual data entry. Built with Next.js, Prisma, and Supabase (PostgreSQL), FinSight AI ensures secure, scalable, and reliable management of financial data.
+
+Additionally, the application generates AI-driven monthly insights and predictive reports, enabling users to understand spending patterns, identify saving opportunities, and make informed financial decisions.
+        </p>
+
+        <div class="project-tech">
+            <span class="tech-tag">React</span>
+            <span class="tech-tag">Next js</span>
+            <span class="tech-tag">clerk / Prisma</span>
+            <span class="tech-tag">Data Analysis</span>
+        </div>
+
+        <!-- Status instead of links -->
+        <div class="project-status">
+            <span class="status-badge">Major Project</span>
+    
+        </div>
+    </div>
+</div>
+
+
+        <div class="project-item" data-project="3">
+    <div class="project-visual">
+        <div class="project-image">
+            
+             <img 
+                src="assets/iwtproject.png" 
+                alt="IWT  Screenshot"
+                class="project-img"
+            />
+            <div class="image-placeholder">
+                <div class="project-overlay">
+                    <div class="overlay-content">
+                        <div class="project-icon">🌐</div>
+                        <div class="project-preview">IWT Web Project</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="project-info">
+        <div class="project-meta">
+            <span class="project-year">2023</span>
+            <span class="project-type">Academic Project</span>
+        </div>
+
+        <h3 class="project-title">IWT – Web Development Project</h3>
+
+        <p class="project-description">
+            An academic web development project created as part of the 
+            Internet and Web Technologies (IWT) curriculum. The project 
+            focuses on building responsive web pages using core web 
+            technologies while following proper structure, styling, 
+            and basic interactivity.
+        </p>
+
+        <div class="project-tech">
+            <span class="tech-tag">HTML</span>
+            <span class="tech-tag">CSS</span>
+            <span class="tech-tag">JavaScript</span>
+            <span class="tech-tag">Responsive Design</span>
+        </div>
+
+        <div class="project-links">
+            <a 
+                href="https://sankalphardiya.github.io/Iwt/" 
+                target="_blank" 
+                class="project-link"
+            >
+                Live Link
+            </a>
+        </div>
+    </div>
+</div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+ <section id="contact" class="contact">
+    <div class="section-container">
+        <div class="section-header">
+            <span class="section-number">03</span>
+            <h2 class="section-title">Contact</h2>
+        </div>
+
+        <div class="contact-content">
+            
+            <!-- Contact Info -->
+            <div class="contact-text">
+                <div class="text-block">
+                    <p class="primary-text">
+                        Let's create something meaningful together. I'm always interested 
+                        in hearing about new projects, collaborations, or opportunities.
+                    </p>
+                </div>
+
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="contact-label">Email</span>
+                        <a href="mailto:sankalp@example.com" class="contact-value">
+                            sankalphardiya18@gmail.com
+                        </a>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">Phone</span>
+    <span class="contact-value" id="phone-number" style="cursor: pointer;">
+                            +91 8269424546
+                        </a>
+                    </div>
+                    <script>
+    const phoneNumber = document.getElementById("phone-number");
+
+    phoneNumber.addEventListener("click", () => {
+        // Copy to clipboard
+        navigator.clipboard.writeText(phoneNumber.textContent.trim())
+            .then(() => {
+                alert("Phone number copied to clipboard!");
+            })
+            .catch((err) => {
+                console.error("Failed to copy: ", err);
+            });
+    });
+</script>
+
+                    <div class="contact-item">
+                        <span class="contact-label">LinkedIn</span>
+                        <a href="www.linkedin.com/in/sankalp-hardiya053" target="_blank" class="contact-value">
+                            linkedin.com/in/sankalp
+                        </a>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">GitHub</span>
+                        <a href="https://github.com/SankalpHardiya" target="_blank" class="contact-value">
+                            github.com/SankalpHardiya
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form-wrapper">
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <label for="name" class="form-label">Name</label>
+                        <input type="text" id="name" name="name" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" id="email" name="email" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea id="message" name="message" class="form-textarea" rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="form-submit">
+                        <span class="submit-text">Send Message</span>
+                        <span class="submit-arrow">→</span>
+                    </button>
+                </form>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+    <div class="footer-container">
+        <div class="footer-content">
+            <div class="footer-text">
+                <span>© 2025 Sankalp Hardiya</span>
+            </div>
+            <div class="footer-links">
+                <!-- Resume PDF -->
+                <a 
+                    href="assets/SankalpHardiya1.pdf" 
+                    target="_blank" 
+                    class="footer-link"
+                >
+                    Resume
+                </a>
+
+                <a 
+                    href="www.linkedin.com/in/sankalp-hardiya053" 
+                    target="_blank" 
+                    class="footer-link"
+                >
+                    LinkedIn
+                </a>
+
+                <a 
+                    href="https://github.com/SankalpHardiya" 
+                    target="_blank" 
+                    class="footer-link"
+                >
+                    GitHub
+                </a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
