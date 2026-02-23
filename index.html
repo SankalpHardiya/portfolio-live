@@ -31,6 +31,9 @@
                 <a href="#about" class="nav-link" data-section="about">About</a>
                 <a href="#work" class="nav-link" data-section="work">Work</a>
                 <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+
+                <!-- NEW -->
+    <button class="chat-btn" id="chatToggle">Chat</button>
             </div>
             <div class="nav-toggle" id="nav-toggle">
                 <span class="hamburger-line"></span>
@@ -480,8 +483,26 @@ Additionally, the application generates AI-driven monthly insights and predictiv
         </div>
     </div>
 </footer>
+<!-- PORTFOLIO CHAT PANEL -->
+<div class="chat-panel" id="chatPanel">
+    <div class="chat-header">
+        <span>Chat with Portfolio</span>
+        <button id="chatClose">✕</button>
+    </div>
 
+    <div class="chat-body" id="chatBody">
+        <div class="chat-message bot">
+            Hi 👋 You can ask about Sankalp's skills, projects, education, or contact details.
+        </div>
+    </div>
 
+    <div class="chat-input">
+        <input type="text" id="chatInput" placeholder="Type your question..." />
+        <button id="chatSend">Send</button>
+    </div>
+</div>
+
+<script src="data/brain.js"></script>
     <script src="script.js"></script>
 </body>
 </html>

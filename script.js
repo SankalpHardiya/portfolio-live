@@ -1,3 +1,118 @@
+/* ================= CHAT SYSTEM ================= */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const chatToggle = document.getElementById("chatToggle");
+    const chatPanel = document.getElementById("chatPanel");
+    const chatClose = document.getElementById("chatClose");
+    const chatSend = document.getElementById("chatSend");
+    const chatInput = document.getElementById("chatInput");
+    const chatBody = document.getElementById("chatBody");
+
+    if (!chatToggle) {
+        console.error("Chat button not found. Check ID.");
+        return;
+    }
+
+    /* -------- OPEN / CLOSE -------- */
+
+    chatToggle.addEventListener("click", () => {
+        chatPanel.classList.add("open");
+        chatInput.focus();
+    });
+
+    chatClose.addEventListener("click", () => {
+        chatPanel.classList.remove("open");
+    });
+
+    /* -------- MESSAGE UI -------- */
+
+    function addMessage(text, type) {
+        const msg = document.createElement("div");
+        msg.classList.add("chat-message", type);
+        msg.innerHTML = text;
+        chatBody.appendChild(msg);
+        chatBody.scrollTop = chatBody.scrollHeight;
+    }
+
+    /* -------- RESPONSE ENGINE -------- */
+
+    function getResponse(message) {
+        const msg = message.toLowerCase().trim();
+
+        if (/(who|name|introduce|about|background|yourself|hello|hi)/.test(msg)) {
+            return `I'm ${PORTFOLIO_BRAIN.name}, a ${PORTFOLIO_BRAIN.role} based in ${PORTFOLIO_BRAIN.location}. 
+            ${PORTFOLIO_BRAIN.intro}`;
+        }
+
+        if (/(skill|stack|technology|tech|language|framework|tools|typescript|react|backend|frontend|api)/.test(msg)) {
+            return `Here is my technical stack:<br><br>• ${PORTFOLIO_BRAIN.skills.join("<br>• ")}`;
+        }
+
+        if (/(project|built|work|portfolio|ai|finsight|herbal|recent)/.test(msg)) {
+            return PORTFOLIO_BRAIN.projects
+                .map(p => `<b>${p.name}</b><br>${p.desc}`)
+                .join("<br><br>");
+        }
+
+        if (/(education|college|degree|cgpa|study|research|paper|certification)/.test(msg)) {
+            return `I'm pursuing B.Tech in Computer Science (2022–2026) with strong focus on software engineering and AI applications.`;
+        }
+
+        if (/(contact|email|phone|github|linkedin|reach|connect)/.test(msg)) {
+            return `
+            📩 Email: ${PORTFOLIO_BRAIN.contact.email}<br>
+            📱 Phone: ${PORTFOLIO_BRAIN.contact.phone}<br>
+            💻 GitHub: ${PORTFOLIO_BRAIN.contact.github}<br>
+            🔗 LinkedIn: ${PORTFOLIO_BRAIN.contact.linkedin}
+            `;
+        }
+
+        if (/(hire|available|job|role|position|full.?time|relocate)/.test(msg)) {
+            return `I'm currently open to Full Stack Developer opportunities.`;
+        }
+
+        if (/(experience|years|mern|level)/.test(msg)) {
+            return `I specialize in MERN stack development with hands-on project experience.`;
+        }
+
+        if (/(location|based|india|indore)/.test(msg)) {
+            return `I'm based in ${PORTFOLIO_BRAIN.location}.`;
+        }
+
+        if (/(resume|cv|download)/.test(msg)) {
+            return `You can download my resume from the footer section.`;
+        }
+
+        return `You can ask about Skills, Projects, Education, Contact or Availability.`;
+    }
+
+    /* -------- SEND MESSAGE -------- */
+
+    function handleSend() {
+        const q = chatInput.value.trim();
+        if (!q) return;
+
+        addMessage(q, "user");
+        chatInput.value = "";
+
+        setTimeout(() => {
+            addMessage(getResponse(q), "bot");
+        }, 300);
+    }
+
+    chatSend.addEventListener("click", handleSend);
+
+    chatInput.addEventListener("keydown", (e) => {
+        if (e.key === "Enter") {
+            e.preventDefault();
+            handleSend();
+        }
+    });
+
+});
+
+
 // Minimalist Portfolio JavaScript
 class MinimalistPortfolio {
     constructor() {
